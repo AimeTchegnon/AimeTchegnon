@@ -17,4 +17,5 @@ Plateforme web personnelle - mon premier grand projet pour apprendre en pratiqua
 Python | HTML | CSS | JavaScript | LaTeX | Scilab | Langage C | Git & GitHub
 
 ## 📫 Me contacter
-LinkedIn : linkedin.com/in/aime-tchegnon
+LinkedIn : https://www.linkedin.com/in/aimé-tchegnon-a0a958450
+
